@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Oxide Browser Colors -->
+    <color name="primary">#2563EB</color>
+    <color name="primary_dark">#1D4ED8</color>
+    <color name="background">#FFFFFF</color>
+    <color name="toolbar_background">#FFFFFF</color>
+    <color name="tabs_background">#F3F4F6</color>
+    <color name="tab_normal">#E5E7EB</color>
+    <color name="tab_selected">#DBEAFE</color>
+    <color name="input_background">#F9FAFB</color>
+    <color name="input_border">#E5E7EB</color>
+    <color name="text_primary">#111827</color>
+    <color name="text_hint">#9CA3AF</color>
+    <color name="icon_tint">#374151</color>
+</resources>
